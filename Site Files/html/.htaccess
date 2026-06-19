@@ -1,0 +1,20 @@
+RewriteEngine on
+
+RewriteRule ^file-utility/close/([A-Z0-9]{64})/ fileUtility.php?showItem=sessionClose&key=$1 [L]
+RewriteRule ^file-utility/close-success/([A-Z0-9]{64})/ fileUtility.php?showItem=sessionClose&key=$1&successMessage=1 [L]
+RewriteRule ^file-utility/download/([A-Z0-9]{64})/(.+)/ fileUtility.php?showItem=fileDownload&key=$1&fileName=$2 [L]
+RewriteRule ^file-utility/list/([A-Z0-9]{64})/$ fileUtility.php?showItem=listMain&key=$1 [L]
+RewriteRule ^file-utility/key-list/ fileUtility.php?showItem=generateKey&whichUtility=LIST&$1 [L]
+RewriteRule ^file-utility/key-upload/ fileUtility.php?showItem=generateKey&whichUtility=UPLOAD&$1 [L]
+RewriteRule ^file-utility/preview/([A-Z0-9]{64})/(.+)/ fileUtility.php?showItem=filePreview&key=$1&fileName=$2 [L]
+RewriteRule ^file-utility/preview-code/ fileUtility.php?showItem=filePreviewCode [L]
+RewriteRule ^file-utility/session-check/([A-Z0-9]{64})/ fileUtility.php?showItem=sessionCheck&key=$1 [L]
+RewriteRule ^file-utility/upload/([A-Z0-9]{64})/$ fileUtility.php?showItem=uploadMain&key=$1 [L]
+RewriteRule ^file-utility/upload/save/ fileUtility.php?showItem=uploadFileSave [L]
+
+RewriteRule ^image-viewer/chunk/$ imageViewer.php?showItem=fetchChunk [L]
+RewriteRule ^image-viewer/close/([A-Z0-9]{64})/$ imageViewer.php?showItem=sessionClose&key=$1 [L]
+RewriteRule ^image-viewer/key-gen/$ imageViewer.php?showItem=generateKey [L]
+RewriteRule ^image-viewer/list/([A-Z0-9]{64})/$ imageViewer.php?showItem=listMain&key=$1 [L]
+RewriteRule ^image-viewer/preview/([A-Z0-9]{64})/([0-9]+)/$ imageViewer.php?showItem=fetchFile&key=$1&fileIndex=$2 [L]
+RewriteRule ^image-viewer/session-check/([A-Z0-9]{64})/ imageViewer.php?showItem=sessionCheck&key=$1 [L]

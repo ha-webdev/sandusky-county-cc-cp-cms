@@ -1,0 +1,128 @@
+body {
+    padding-top: 25px;
+}
+
+.dropzone {
+    border: 3px dashed rgb(200, 200, 200);
+    border-radius: 8px;
+    /*background: url('/images/documentBack.jpg') rgb(255, 255, 255) bottom right no-repeat;*/
+    background-size: 220px 147px;
+    min-height: 150px;
+
+}
+
+.dropzone .dz-message {
+    color: rgb(100, 100, 120);
+    font-style: italic;
+    font-size: 18pt;
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+body>.container-fluid:nth-child(1)>.row {
+    margin-top: 50px;
+}
+
+.container-scroll {
+    overflow: scroll;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.container-scroll .table {
+    margin-bottom: 0;
+}
+
+.panel {
+    box-shadow: none;
+    -webkit-box-shadow: none;
+}
+
+.panel .container-scroll .table>tbody>tr:first-child>td {
+    border-top: none !important;
+}
+
+.panel .container-scroll {
+    border-radius: 4px;
+}
+
+.col-session-message {
+    color: rgb(125, 125, 150);
+}
+
+.container-scroll-1 {
+    height: 100px;
+}
+
+.container-scroll-2 {
+    height: 200px;
+}
+
+.container-scroll-3 {
+    height: 300px;
+}
+
+.container-scroll-4 {
+    height: 400px;
+}
+
+.container-scroll-5 {
+    height: 500px;
+}
+
+/* TODO: Vertically aligning text isn't working */
+.container-upload-file-list table td,
+.container-file-list table td {
+    vertical-align: middle;
+}
+
+.container-upload-file-list table td:nth-child(3),
+.container-file-list table td:nth-child(3) {
+    text-align: right;
+}
+
+.well-source-path-container {
+    border: 3px dashed rgb(200, 200, 200);
+    border-radius: 8px;
+    background-color: rgb(250, 250, 250);
+}
+
+.well-source-path-container h4 {
+    text-align: center;
+    color: rgb(175, 175, 175);
+    font-style: italic;
+    font-size: 18pt;
+}
+
+@media (min-width: 768px) {
+
+    .col-caption-primary {
+        text-align: left;
+    }
+
+    .col-session-message {
+        padding-top: 20px;
+    }
+
+}
+
+@media (min-height: 400px) {
+    /* This is generally the default size so there usually won't be any selectors here */
+}
+
+@media (min-height: 600px) {
+    .dropzone {
+        min-height: 350px;
+        /*background-size: 259px 171px;*/
+        background-size: 250px;
+    }
+}
+
+@media (min-height: 800px) {
+    .dropzone {
+        min-height: 550px;
+        background-size: 388px 257px;
+    }
+}
